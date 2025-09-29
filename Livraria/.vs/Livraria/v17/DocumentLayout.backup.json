@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\services\\services\\autorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\services\\services\\autorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\services\\interfaces\\iautorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\services\\interfaces\\iautorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\dtos\\autordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\dtos\\autordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\dtos\\livrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\dtos\\livrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\migrations\\20250926150704_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\migrations\\20250926150704_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\livraria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\livraria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|c:\\users\\gabriel.soares\\source\\repos\\livraria\\livraria\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2BE13C4D-DAF9-43D3-9A19-8585168F9BB5}|Livraria\\Livraria.csproj|solutionrelative:livraria\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutorService.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Services\\Services\\AutorService.cs",
+              "RelativeDocumentMoniker": "Livraria\\Services\\Services\\AutorService.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Services\\Services\\AutorService.cs",
+              "RelativeToolTip": "Livraria\\Services\\Services\\AutorService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T14:08:00.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAutorService.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Services\\Interfaces\\IAutorService.cs",
+              "RelativeDocumentMoniker": "Livraria\\Services\\Interfaces\\IAutorService.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Services\\Interfaces\\IAutorService.cs",
+              "RelativeToolTip": "Livraria\\Services\\Interfaces\\IAutorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T14:04:49.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutorController.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Controllers\\AutorController.cs",
+              "RelativeDocumentMoniker": "Livraria\\Controllers\\AutorController.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Controllers\\AutorController.cs*",
+              "RelativeToolTip": "Livraria\\Controllers\\AutorController.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAjwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:34:27.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Controllers\\LivroController.cs",
+              "RelativeDocumentMoniker": "Livraria\\Controllers\\LivroController.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Controllers\\LivroController.cs",
+              "RelativeToolTip": "Livraria\\Controllers\\LivroController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAiwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:34:12.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Models\\Autor.cs",
+              "RelativeDocumentMoniker": "Livraria\\Models\\Autor.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Models\\Autor.cs",
+              "RelativeToolTip": "Livraria\\Models\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:56:40.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Livro.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Models\\Livro.cs",
+              "RelativeDocumentMoniker": "Livraria\\Models\\Livro.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Models\\Livro.cs",
+              "RelativeToolTip": "Livraria\\Models\\Livro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:54:50.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\appsettings.json",
+              "RelativeDocumentMoniker": "Livraria\\appsettings.json",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\appsettings.json",
+              "RelativeToolTip": "Livraria\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T13:45:32.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Program.cs",
+              "RelativeDocumentMoniker": "Livraria\\Program.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Program.cs",
+              "RelativeToolTip": "Livraria\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:45:39.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Data\\Context.cs",
+              "RelativeDocumentMoniker": "Livraria\\Data\\Context.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Data\\Context.cs",
+              "RelativeToolTip": "Livraria\\Data\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:29:47.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LivroDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\DTOs\\LivroDTO.cs",
+              "RelativeDocumentMoniker": "Livraria\\DTOs\\LivroDTO.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\DTOs\\LivroDTO.cs",
+              "RelativeToolTip": "Livraria\\DTOs\\LivroDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:58:32.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AutorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\DTOs\\AutorDTO.cs",
+              "RelativeDocumentMoniker": "Livraria\\DTOs\\AutorDTO.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\DTOs\\AutorDTO.cs",
+              "RelativeToolTip": "Livraria\\DTOs\\AutorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:58:56.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Livraria.csproj",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Livraria.csproj",
+              "RelativeDocumentMoniker": "Livraria\\Livraria.csproj",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Livraria.csproj",
+              "RelativeToolTip": "Livraria\\Livraria.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T14:05:13.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250926150704_initial.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Migrations\\20250926150704_initial.cs",
+              "RelativeDocumentMoniker": "Livraria\\Migrations\\20250926150704_initial.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Migrations\\20250926150704_initial.cs",
+              "RelativeToolTip": "Livraria\\Migrations\\20250926150704_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:07:04.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Livraria\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Livraria\\Livraria\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Livraria\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T13:42:55.373Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
