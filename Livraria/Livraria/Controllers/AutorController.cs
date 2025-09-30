@@ -1,10 +1,6 @@
-﻿using Livraria.Data;
-using Livraria.DTOs;
-using Livraria.Models;
+﻿using Livraria.DTOs;
 using Livraria.Services.Interfaces;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace Livraria.Controllers
 {
@@ -41,72 +37,72 @@ namespace Livraria.Controllers
         [HttpGet("Buscar")]
         public ActionResult<IEnumerable<AutorDTO>> GetBuscar([FromQuery] string nomeAutor)
         {
-            if (string.IsNullOrEmpty(nomeAutor))
-                return BadRequest("Informe o nome do Autor.");
+            try
+            {
+                var autores = _autorService.BuscarAutoresPorNome(nomeAutor);
 
-            var autores = _autorService.GetAutores()
-                .Where(a => a.Nome.Contains(nomeAutor))
-                .Select(a => new AutorDTO
-                {
-                    AutorId = a.AutorId,
-                    Nome = a.Nome,
-                    Livros = a.Livros
-                        .Select(l => new LivroResumoDTO
-                        {
-                            LivroId = l.LivroId,
-                            Titulo = l.Titulo
-                        }).ToList()
-                })
-                .ToList();
+                if (autores == null)
+                    return NotFound("Nenhum autor foi encontrado com esse nome.");
 
-            if (!autores.Any())
-                return NotFound("Nenhum autor foi encontrado com esse nome.");
-
-            return Ok(autores);
-            //}
-
-            //[HttpPost("Adicionar")]
-            //public ActionResult AdicionarAutor([FromBody] Autor autor)
-            //{
-
-            //    if (autor == null || string.IsNullOrEmpty(autor.Nome))
-            //        return BadRequest("Preencha todos os campos!");
-
-            //    _context.Autores.Add(autor);
-
-            //    _context.SaveChanges();
-
-            //    return Ok(autor);
-            //}
-
-            //[HttpPut("Alterar")]
-            //public ActionResult TrocarNome(int id, [FromBody] string novoNome)
-            //{
-            //    var autor = _context.Autores.FirstOrDefault(a => a.AutorId == id);
-
-            //    if (autor == null)
-            //        return NotFound();
-
-            //    autor.Nome = novoNome;
-            //    _context.SaveChanges();
-
-            //    return Ok(autor);
-            //}
-
-            //[HttpPut("Deletar/{id}")]
-            //public ActionResult DeletarAutor(int id)
-            //{
-            //    var autor = _context.Autores.FirstOrDefault(a => a.AutorId == id);
-
-            //    if (autor == null)
-            //        return NotFound();
-
-            //    _context.Autores.Remove(autor);
-
-            //    _context.SaveChanges();
-
-            //    return Ok(autor);
-            //}
+                return Ok(autores);
+            }
+            catch (ArgumentException ex)
+            {
+                return BadRequest(ex.Message);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erro interno: {ex.Message}");
+            }
         }
+
+        [HttpPost("Adicionar")]
+        public ActionResult<AutorDTO> Adicionar([FromBody] AddAutorDTO dto)
+        {
+            if (dto == null || string.IsNullOrEmpty(dto.Nome))
+                return BadRequest("Informe o nome do autor.");
+
+            try
+            {
+                var autor = _autorService.AdicionarAutor(dto);
+                return Ok(autor);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erro ao adicionar autor: {ex.Message}");
+            }
+        }
+
+            [HttpPut("Alterar")]
+        public ActionResult<AutorDTO> TrocarNome(int id, [FromBody] string novoNome)
+        {
+            var autorAtualizado = _autorService.AtualizarNome(id, novoNome);
+
+            if (autorAtualizado == null)
+                return NotFound("Autor não encontrado.");
+
+            return Ok(autorAtualizado);
+        }
+
+        [HttpDelete("Deletar/{id}")]
+        public ActionResult<AutorDTO> DeletarAutor(int id)
+        {
+            try
+            {
+                var autorDeletado = _autorService.DeletarAutor(id);
+
+                if (autorDeletado == null)
+                    return NotFound("Autor não encontrado.");
+
+                return Ok(autorDeletado);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Erro interno: {ex.Message}");
+            }
+        }
+
     }
 }
+
+

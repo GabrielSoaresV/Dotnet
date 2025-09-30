@@ -111,3 +111,4 @@ C:\Users\gabriel.soares\source\repos\Livraria\Livraria\bin\Debug\net8.0\ru\Micro
 C:\Users\gabriel.soares\source\repos\Livraria\Livraria\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
 C:\Users\gabriel.soares\source\repos\Livraria\Livraria\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
 C:\Users\gabriel.soares\source\repos\Livraria\Livraria\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\gabriel.soares\source\repos\Livraria\Livraria\obj\Debug\net8.0\Livraria.sourcelink.json
