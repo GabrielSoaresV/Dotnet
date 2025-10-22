@@ -1,0 +1,36 @@
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\appsettings.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.staticwebassets.endpoints.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.exe
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.deps.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.runtimeconfig.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Parte 1 Entidades.pdb
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.csproj.AssemblyReference.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.AssemblyInfoInputs.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.AssemblyInfo.cs
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.sourcelink.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\scopedcss\bundle\Parte 1 Entidades.styles.css
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 .6F090692.Up2Date
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\refint\Parte 1 Entidades.dll
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.pdb
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\Parte 1 Entidades.genruntimeconfig.cache
+C:\Users\gabriel.soares\source\repos\Parte 1 Entidades\Parte 1 Entidades\obj\Debug\net8.0\ref\Parte 1 Entidades.dll

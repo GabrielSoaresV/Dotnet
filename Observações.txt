@@ -1,0 +1,9 @@
+﻿Tempo: 
+	Inicio = 8:23		22/10/2025
+	Termino = 10:12		22/10/2025
+
+Difuculdades:
+	* Alterar a mensagem de erro do console para que apenas uma mensagem amigável fosse exibida.
+
+Observação:
+	* Aprendi o conceite de private set e como usá-lo.
