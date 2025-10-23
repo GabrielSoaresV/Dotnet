@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|UnitTestProject1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\unittestproject1\\cpftests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\cpftests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\unittestproject1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\observa\u00E7\u00F5es.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\observa\u00E7\u00F5es.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\valueobjects\\cpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\valueobjects\\cpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\entities\\pedido .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\entities\\pedido .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\mercatto\\src\\domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1188CE-5271-4D8E-835C-72DD4B8863F7}|Mercatto\\Mercatto.csproj|solutionrelative:mercatto\\src\\domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B4469F-2961-4E07-A7B9-D6BEE15E9F55}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\gabriel.soares\\source\\repos\\mercatto\\unittestproject1\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTestProject1",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\UnitTestProject1.csproj",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTestProject1.csproj",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\UnitTestProject1.csproj",
+              "RelativeToolTip": "UnitTestProject1\\UnitTestProject1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-23T14:35:38.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\packages.config",
+              "RelativeDocumentMoniker": "UnitTestProject1\\packages.config",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\packages.config",
+              "RelativeToolTip": "UnitTestProject1\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-23T14:35:22.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CpfTests.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\CpfTests.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\CpfTests.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\CpfTests.cs",
+              "RelativeToolTip": "UnitTestProject1\\CpfTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:31:39.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:29:51.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\API\\Program.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\API\\Program.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\API\\Program.cs",
+              "RelativeToolTip": "Mercatto\\src\\API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:22:35.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cpf.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\ValueObjects\\Cpf.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\ValueObjects\\Cpf.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\ValueObjects\\Cpf.cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\ValueObjects\\Cpf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:07:28.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:58:29.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Observa\u00E7\u00F5es.txt",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\Observa\u00E7\u00F5es.txt",
+              "RelativeDocumentMoniker": "Mercatto\\Observa\u00E7\u00F5es.txt",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\Observa\u00E7\u00F5es.txt",
+              "RelativeToolTip": "Mercatto\\Observa\u00E7\u00F5es.txt",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAiwD4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-23T13:50:56.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:32:08.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pedido .cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Pedido .cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\Entities\\Pedido .cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Pedido .cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\Entities\\Pedido .cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwDAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:28:57.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:22:37.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "Mercatto\\src\\Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Users\\gabriel.soares\\source\\repos\\Mercatto\\Mercatto\\src\\Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "Mercatto\\src\\Domain\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:20:01.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

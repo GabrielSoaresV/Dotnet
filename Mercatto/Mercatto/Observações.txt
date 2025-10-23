@@ -1,0 +1,70 @@
+﻿PARTE 1 ENTIDADES
+
+Exercicio 1:
+
+Tempo: 
+	Inicio = 8:23		22/10/2025
+	Termino = 10:12		22/10/2025
+
+Difuculdades:
+	* Entender o conceito de DDD (Domain-Driven Design).
+
+Observação:
+	* Aprendi o conceite de private set e como usá-lo.
+_____________________________________________________________________________________________
+
+
+Exercicio 2:
+
+Tempo: 
+	Inicio = 8:12		23/10/2025
+	Termino = 10:45		23/10/2025
+
+Difuculdades:
+	*
+
+Observação:
+	* Configuração uma mensagem personalizada de erro no console.
+_____________________________________________________________________________________________
+
+
+Exercicio 3:
+
+Tempo: 
+	Inicio = 10:52		23/10/2025
+	Termino = 11:17		23/10/2025
+
+Difuculdades:
+	*
+
+Observação:
+	* Uso do private set para impedir alteração direta de Status fora desse método.
+_____________________________________________________________________________________________
+
+
+Exercicio 4:
+
+Tempo: 
+	Inicio = 11:17		23/10/2025
+	Termino = 11:36		23/10/2025
+
+Difuculdades:
+	* Propriedade de classe "sealed" o que é e como usar.
+	* Usar Equals e GetHashCode para garantir que os objetos com o mesmo endereço sejam considerados iguais.
+
+Observação:
+	* Uso do Regex para fazer a validação do formato de e-mail.
+_____________________________________________________________________________________________
+
+
+Exercicio 5:
+
+Tempo: 
+	Inicio = 11:37		23/10/2025
+	Termino = 11:49		23/10/2025
+
+Difuculdades:
+	* Implementar a validação correta do CPF, incluindo os dígitos verificadores, mantendo o Value Object imutável.
+
+Observação:
+	* Tratamento consistente de erros para CPFs inválidos.

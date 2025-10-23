@@ -1,0 +1,6 @@
+@Mercatto_HostAddress = http://localhost:5210
+
+GET {{Mercatto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
