@@ -1,9 +1,36 @@
-﻿Tempo: 
+PARTE 1 ENTIDADES
+
+Exercicio 1
+Tempo: 
 	Inicio = 8:23		22/10/2025
 	Termino = 10:12		22/10/2025
 
 Difuculdades:
-	* Alterar a mensagem de erro do console para que apenas uma mensagem amigável fosse exibida.
+	* Entender a lógica do DDD (Domain-Driven Design).
 
 Observação:
 	* Aprendi o conceite de private set e como usá-lo.
+_____________________________________________________________________________________________
+
+Exercicio 2
+Tempo: 
+	Inicio = 8:12		23/10/2025
+	Termino = 10:45		23/10/2025
+
+Difuculdades:
+	*
+
+Observação:
+	* Configuração uma mensagem personalizada de erro no console.
+_____________________________________________________________________________________________
+
+Exercicio 3
+Tempo: 
+	Inicio = 10:52		23/10/2025
+	Termino = 11:17		23/10/2025
+
+Difuculdades:
+	*
+
+Observação:
+	* Uso do private set para impedir alteração direta de Status fora desse método.
